@@ -1,1 +1,1 @@
-Welcome to the AdvancedModreq wiki!
+Welcome to the AdvancedModreq wiki! 1.0!
