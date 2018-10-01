@@ -118,4 +118,4 @@
     advancedmodreq.notifications.new:
         description: Notify player if a new ticket was created
     advancedmodreq.notifications.claimed:
-        description: Notify player if a ticket was claimed```
+        description: Notify player if a ticket was claimed
