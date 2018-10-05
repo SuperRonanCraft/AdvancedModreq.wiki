@@ -1,4 +1,7 @@
 * [Home](Home)
-### First steps
+### Getting Started
 * [Config](Config)
+* [MySQL](MySQL)
+
+### Other
 * [Permissions](Permissions)
