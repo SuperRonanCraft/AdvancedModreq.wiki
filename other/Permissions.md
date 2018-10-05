@@ -1,9 +1,9 @@
-##Permissions  
+## Permissions ##
 
 Here's the full list of permissions with their descriptions!
 
 ---
-###Tip  
+### Tip ###
 The "chidlren" node means what other permissions are also included in the parent permission
 Just add "advancedmodreq.*" get give a player ALL permission to the plugin :)
 
