@@ -7,15 +7,14 @@
 - [Notifications](#notifications)
 - [Category](#category)
 - [Economy](#economy)
-- [Alias](#alias)
 
 ---
 ### Disable-Updater ###
-Info: Disable the "update avaiable" if an update is available  
+Disable the "update avaiable" if an update is available  
 
 ---
 ### Language-File ###
-Info: Set the language, accessible at the [lang](files/lang) file  
+Set the language, accessible at the [lang](files/lang) file  
 
 ---
 ### Settings ###

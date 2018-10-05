@@ -1,5 +1,3 @@
-## Permissions ##
-
 Here's the full list of permissions with their descriptions!
 
 ---

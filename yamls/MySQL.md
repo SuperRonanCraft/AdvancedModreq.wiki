@@ -1,13 +1,10 @@
-# MySQL ([View Default MySQL File](files/mysql.yml))
-***
+Here's the full description of every part of the mysql file!
+
 ## Summary
 - [MySQL](#mysql)
-- [Language-File](#language-file)
-- [Settings](#settings)
-- [Notifications](#notifications)
-- [Category](#category)
-- [Economy](#economy)
-- [Alias](#alias)
+- [Timer](#timer)
+- [Debug](#debug)
+- [DownloadOnReload](#downloadonreload)
 
 ### MySQL
 Basic mysql settings to set the host/port etc.
