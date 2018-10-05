@@ -8,6 +8,7 @@ This wiki will help you on how to create a menu and adding stuff like items with
 
 ## Other Resources
    * [Permissions](Permissions): View the full list of permissions
+   * [Placeholders](Placeholders): Placeholders with PlaceholderAPI
 
 <p align="center">
   <b>Wiki is a work in progress!</b>

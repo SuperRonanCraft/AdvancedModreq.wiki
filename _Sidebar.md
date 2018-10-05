@@ -5,3 +5,4 @@
 
 ### Other
 * [Permissions](Permissions)
+* [Placeholders](Placeholders)

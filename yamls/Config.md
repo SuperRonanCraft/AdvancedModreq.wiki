@@ -1,5 +1,5 @@
-# Config ([View Default Config File](files/config.yml))
-***
+Here's the full config file and it's description of each section!
+
 ## Summary ##
 - [Disable-Updater](#disable-updater)
 - [Language-File](#language-file)
@@ -80,7 +80,6 @@ Info: Tickets can have a category type to organize situations
     Create a custom category with it's name as the section  
     Example:
       ```yaml
-      Category:
         Categories:
           - <CUSTOMCATEGORYNAME>:
               Description: 
