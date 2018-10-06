@@ -1,5 +1,5 @@
 Here's the full config file and it's description of each section!
-Need the default file? Get it [here](blob/master/files/config.yml)
+Need the default file? Get it [here](files/config.yml)
 
 ## Summary ##
 - [Disable-Updater](#disable-updater)
@@ -15,7 +15,7 @@ Disable the "update avaiable" if an update is available
 
 ---
 ### Language-File ###
-Set the language, accessible at the [lang](files/lang) file  
+Set the language, view all available lang files [here](files/all.md)
 
 ---
 ### Settings ###
