@@ -1,6 +1,6 @@
 Here's the full file list that AdvancedModreq uses!
 
-## Summary ##
+## Available Files ##
 - [Config](config.yml)
 - [Discord](discord.yml)
 - [Menu](menu.yml)
