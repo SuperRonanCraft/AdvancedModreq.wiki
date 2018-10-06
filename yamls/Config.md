@@ -18,8 +18,8 @@ Set the language, accessible at the [lang](files/lang) file
 
 ---
 ### Settings ###
-Info: Basic Plugin settings that can be disabled/changed
-***
+Basic Plugin settings that can be disabled/changed
+
   * #### MinimumWords ####
     The minimum amount of words a ticket must be to allow submitting  
 
@@ -71,7 +71,7 @@ Notifications:
 
 ---
 ### Category ###
-Info: Tickets can have a category type to organize situations
+Tickets can have a category type to organize situations
 
   * #### Enabled ####
     Enable the Categories system?  
@@ -94,8 +94,8 @@ Info: Tickets can have a category type to organize situations
       ```
 
 ### Economy ###
-Info: Make a ticket cost some cash to create a submission
-***
+Make a ticket cost some cash to create a submission
+
   * #### Enabled ####
     Enable the Economy system?
   * #### Price ####
