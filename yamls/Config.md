@@ -1,4 +1,5 @@
 Here's the full config file and it's description of each section!
+Need the default file? Get it [here](files/config.yml)
 
 ## Summary ##
 - [Disable-Updater](#disable-updater)
@@ -93,6 +94,7 @@ Tickets can have a category type to organize situations
               Item: 'wool:1:5' # Format <item>:[damage]:[amount]
       ```
 
+---
 ### Economy ###
 Make a ticket cost some cash to create a submission
 
