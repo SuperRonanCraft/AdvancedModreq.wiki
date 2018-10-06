@@ -1,4 +1,5 @@
 Here's the full description of every part of the mysql file!
+Need the default file? Get it [here](files/mysql.yml)
 
 ## Summary
 - [MySQL](#mysql)

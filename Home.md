@@ -3,14 +3,14 @@ Welcome to the Official wiki of **[AdvancedModreq](https://www.spigotmc.org/reso
 This wiki will help you on how to create a menu and adding stuff like items with different names, lores, enchantments, commands, ect.
 
 ## Getting Started 
-   * [Config](yamls/Config.md): Learn the configuration file.
-   * [MySQL](yamls/MySQL.md): Check how to add mysql support!
-   * [Discord](yamls/Discord.md): Check how to have Discord intergration!
+   * [Config](Config): Learn the configuration file.
+   * [MySQL](MySQL): Check how to add mysql support!
+   * [Discord](Discord): Check how to have Discord intergration!
 
 ## Other Resources
-   * [Permissions](other/Permissions.md): View the full list of permissions
-   * [Placeholders](other/Placeholder.md): Placeholders with PlaceholderAPI
-   * [All Files](files/all.md)
+   * [Permissions](Permissions): View the full list of permissions
+   * [Placeholders](Placeholder): Placeholders with PlaceholderAPI
+   * [All Files](All): View every default file
 
 <p align="center">
   <b>Wiki is a work in progress!</b>

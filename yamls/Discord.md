@@ -1,6 +1,7 @@
 #### Must have [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) installed
 
 Here's the full discord file and it's description of each section!
+Need the default file? Get it [here](files/discord.yml)
 
 ## Summary ##
 - [ChannelId](#channelid)

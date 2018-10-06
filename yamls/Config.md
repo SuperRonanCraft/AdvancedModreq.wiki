@@ -15,7 +15,7 @@ Disable the "update avaiable" if an update is available
 
 ---
 ### Language-File ###
-Set the language, view all available lang files [here](files/all.md)
+Set the language, view all available lang files [here](All)
 
 ---
 ### Settings ###
