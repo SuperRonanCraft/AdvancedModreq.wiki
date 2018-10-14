@@ -1,14 +1,14 @@
-Here's the full file list that AdvancedModreq uses!
+Here's the full default file list of AdvancedModreq!
 
 ## Available Files ##
-- [Config](config.yml)
-- [Discord](discord.yml)
-- [Menu](menu.yml)
-- [MySQL](mysql.yml)
-- [Timers](timers.yml)
+- [Config](files/config.yml)
+- [Discord](files/discord.yml)
+- [Menu](files/menu.yml)
+- [MySQL](files/mysql.yml)
+- [Timers](files/timers.yml)
 - Language Files
-    - [English](lang/en.yml)
-    - [Español](lang/es.yml)
-    - [Deutsche](lang/de.yml)   
+    - [English](files/lang/en.yml)
+    - [Español](files/lang/es.yml)
+    - [Deutsche](files/lang/de.yml)   
 
 ---
