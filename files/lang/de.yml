@@ -7,7 +7,7 @@
 ## https://github.com/SuperRonanCraft/AdvancedModreq
 ##
 Messages:
-  Prefix: '&7[&6&lAdvancedModreq&7] '
+  Prefix: '&7[&6AdvancedModreq&7] '
   Error: '%prefix%&cError! &7Bitte melde einem Admin, dass was schiefgelaufen ist!'
   Reload: '%prefix%&aConfig neu geladen!'
   Language:
@@ -17,11 +17,11 @@ Messages:
     Command: '%prefix%&cUngültiges Argument! Versuch &7/%command% help'
     Player: '%prefix%&Error! Ungültiger spieler %player%'
     Ticket: '%prefix%&cError! Ungültiger Ticket id #%ticket_id%'
+    Level: '%prefix%&cError! &7Bitte nutze eine Zahl von 1-5. 1 ist niedrig, 5 ist hoch!'
   NoPermission: '%prefix%&cSorry! &7Du hast keine Rechte dafür!'
   TooShort: '%prefix%&cSorry! Dein Gesuch muss mindestens %amount% Wörter haben!'
   Rating:
     NotResolved: '%prefix%&cError! &7Dieses Ticket ist noch nicht gelöst!'
-    Error: '%prefix%&cError! &7Bitte nutze eine Zahl von 1-5. 1 ist niedrig, 5 ist hoch!'
     Feedback: '%prefix%&7Ticket #%ticket_id% mit %ticket_rating%&7 bewertet! &fDanke für dein Feedback!'
     Join: '%prefix%&7Du scheinst %ticket_amount% gelöste(s) Ticket(s) zu haben. Möchtest du vielleicht eine Bewertung geben? &8Nutze "/modreq status" für mehr!'
     Rated: '%prefix%&cSorry! &7Bewertungen für Ticket #%ticket_id% wurden geschlossen!'
@@ -84,11 +84,17 @@ Messages:
       Success: '%prefix%&aEs gibt gerade %ticket_amount% geschlossene(s) Ticket(s) mit der/den id(s)&7: %ticket_list%'
       Failed: '%prefix%&eEs gibt gerade keine geschlossenen Tickets!'
   Claim:
-    Broadcast: '%prefix%&f%ticket_claimedby% has claimed ticket #%ticket_id%!'
-    Success: '%prefix%&aSuccess! &7You have claimed this ticket, disallowing other moderators from altering it!!'
-    Failed: '%prefix%&cSorry! &7Seems like &f%player%&7 has claimed this ticket, removing the ability for you to alter it!'
+    Broadcast: '%prefix%&f%ticket_claimedby% has claimed ticket &a#%ticket_id%&f!'
+    Success: '%prefix%&aSuccess! &7You have claimed ticket &f#%ticket_id%&7, disallowing other moderators from altering it!!'
+    Failed: '%prefix%&cSorry! &7Seems like &f%ticket_claimedby%&7 has claimed this ticket, removing the ability for you to alter it!'
     Locked: '%prefix%&cWhoops! &7Looks like another moderator beat you to it! &fYou are not able to alter this ticket any longer!'
-    Already: '%prefix%&bWoah! &7Looks like you have already claimed ticket #%ticket_id%!'
+    Already: '%prefix%&bWoah! &7Looks like you have already claimed ticket &f#%ticket_id%&7!'
+  Unclaim:
+    Success: '%prefix%&aSuccess! &7You have unclaimed the ticket &f#%ticket_id%&7!'
+    Failed: '%prefix%&cSorry! &7Seems like you can''t unclaim a ticket you haven''t claimed!'
+    Already: '%prefix%&7Seems like ticket &f#%ticket_id%&7 is already unclaimed!'
+  Importance:
+    Success: '%prefix%&7Ticket #%ticket_id% has a new importance level of %ticket_importance%&7!'
 
 Placeholders:
   ## Für weitere Zeitformate, besuche: https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html
@@ -154,7 +160,7 @@ Help:
 Usage:
   Report: '%prefix%&7Verwendung: &6/%command% <Nachricht>'
   Create: '%prefix%&7Verwendung: &6/%command% create <Nachricht>'
-  Close: '%prefix%&7Verwendung: &6/%command% close <ticketID>'
+  Close: '%prefix%&7Verwendung: &6/%command% close <ticketID> [Nachricht]'
   Open: '%prefix%&7Verwendung: &6/%command% open <ticketID>'
   Teleport: '%prefix%&7Verwendung: &6/%command% tp <ticketID>'
   View: '%prefix%&7Verwendung: &6/%command% view <ticketID>'

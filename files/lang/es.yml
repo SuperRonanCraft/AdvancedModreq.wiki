@@ -1,6 +1,6 @@
 # Español
 Messages:
-  Prefix: '&7[&6&lAdvancedModreq&7] '
+  Prefix: '&7[&6AdvancedModreq&7] '
   Error: '%prefix%&cError! &7Porfavor aconseja un Admin que algo mal paso!'
   Reload: '%prefix%&aConfig recargado!'
   Language:
@@ -10,11 +10,11 @@ Messages:
     Command: '%prefix%&cInvalid argumento! Intenta &7/%command% help'
     Player: '%prefix%&c¡Error! Jugador inválido %player%'
     Ticket: '%prefix%&cError! Invalido identificación de entrada #%ticket_id%'
+    Level: '%prefix%&cError! &7Porfavor utilizar un entero que van desde 1-5! &81 siendo baja, 5 siendo alta!'
   NoPermission: '%prefix%&cLo siento! &7¡No tienes permiso para hacer esto!'
   TooShort: '%prefix%&cSorry! Su solicitud debe ser más larga que %amount% palabras!'
   Rating:
     NotResolved: '%prefix%&cError! &7Este billete aún no se ha resuelto!'
-    Error: '%prefix%&cError! &7Porfavor utilizar un entero que van desde 1-5! &81 siendo baja, 5 siendo alta!'
     Feedback: '%prefix%&7Entrada #%ticket_id% clasificado %ticket_rating%&7! &fGracias por sus comentarios!'
     Join: '%prefix%&7Puede que tenga %ticket_amount% resuelto boleto(s), agregando una puntuación a su experiencia? &8Utiliza "/modreq status" para mas!'
     Rated: '%prefix%&cLo Siento! &7Las tarifas se han bloqueado para el boleto #%ticket_id%!'
@@ -77,11 +77,17 @@ Messages:
       Success: '%prefix%&aActualmente hay %ticket_amount% entrada(s) con el numero&7: %ticket_list%'
       Failed: '%prefix%&e¡Actualmente no hay entradas!'
   Claim:
-    Broadcast: '%prefix%&f%ticket_claimedby% a reclamado el boleto #%ticket_id%!'
-    Success: '%prefix%&aExito! &7%ticket_claimedby% a reclamado el boleto #%ticket_id%, sin permitir que otros moderadores lo alteren!'
-    Failed: '%prefix%&c¡Lo siento!&7 Parece que %player% ha reclamado este boleto, eliminando la capacidad de alterarlo!'
+    Broadcast: '%prefix%&f%ticket_claimedby% a reclamado el boleto &a#%ticket_id%&f!'
+    Success: '%prefix%&aExito! &7Reclamaste el boleto &f#%ticket_id%&7, sin permitir que otros moderadores lo alteren!'
+    Failed: '%prefix%&c¡Lo siento!&7 Parece que &7%ticket_claimedby%&7 ha reclamado este boleto, eliminando la capacidad de alterarlo!'
     Locked: '%prefix%&cDesculpa. &7Se parece que otro moderador te gano! &fTu no pueder cambiar el estado de este boleto!'
-    Already: '%prefix%&bEspera! &7Se parece que ya tu reclamaste el boleto #%ticket_id%!'
+    Already: '%prefix%&bEspera! &7Se parece que ya tu reclamaste el boleto &f#%ticket_id%&7!'
+  Unclaim:
+    Success: '%prefix%&aSuccess! &7You have unclaimed the ticket &f#%ticket_id%&7!'
+    Failed: '%prefix%&cSorry! &7Seems like you can''t unclaim a ticket you haven''t claimed!'
+    Already: '%prefix%&7Seems like &f#%ticket_id%&7 is already unclaimed!'
+  Importance:
+    Success: '%prefix%&7Ticket #%ticket_id% has a new importance level of %ticket_importance%&7!'
 
 Placeholders:
   ## Para más formatos de tiempo, vaya aquí: https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html
@@ -147,7 +153,7 @@ Help:
 Usage:
   Report: '%prefix%&7Usage: &6/%command% <mensaje>'
   Create: '%prefix%&7Uso: &6/%command% create <mensaje>'
-  Close: '%prefix%&7Uso: &6/%command% close <ticketID>'
+  Close: '%prefix%&7Uso: &6/%command% close <ticketID> [mensaje]'
   Open: '%prefix%&7Uso: &6/%command% open <ticketID>'
   Teleport: '%prefix%&7Uso: &6/%command% tp <ticketID>'
   View: '%prefix%&7Uso: &6/%command% view <ticketID>'

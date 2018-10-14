@@ -1,5 +1,5 @@
 Messages:
-  Prefix: '&7[&6&lAdvancedModreq&7] '
+  Prefix: '&7[&6AdvancedModreq&7] '
   Error: '%prefix%&cError! &7Please advise an Admin that something went wrong!'
   Reload: '%prefix%&aConfig reloaded!'
   Language:
@@ -9,11 +9,11 @@ Messages:
     Command: '%prefix%&cInvalid argument! Try &7/%command% help'
     Player: '%prefix%&cError! Invalid Player id %player%'
     Ticket: '%prefix%&cError! Invalid Ticket id #%ticket_id%'
+    Level: '%prefix%&cError! &7Please use an integer ranging from 1-5! &81 being low, 5 being high!'
   NoPermission: '%prefix%&cSorry! &7You don''t have permission to do this!' 
   TooShort: '%prefix%&cSorry! Your request must be longer than %amount% words!'
   Rating:
     NotResolved: '%prefix%&cError! &7This ticket is not yet resolved!'
-    Error: '%prefix%&cError! &7Please use an integer ranging from 1-5! &81 being low, 5 being high!'
     Feedback: '%prefix%&7Ticket #%ticket_id% rated %ticket_rating%&7! &fThank you for your feedback!'
     Join: '%prefix%&7You seem to have %ticket_amount% resolved ticket(s), mind adding a rating to your experience? &8Use "/modreq status" for more!'
     Rated: '%prefix%&cSorry! &7Ratings have been locked for ticket #%ticket_id%!'
@@ -76,11 +76,17 @@ Messages:
       Success: '%prefix%&aCurrent there are %ticket_amount% ticket(s) with the id''s&7: %ticket_list%'
       Failed: '%prefix%&eThere are currently no tickets!'
   Claim:
-    Broadcast: '%prefix%&f%ticket_claimedby% has claimed ticket #%ticket_id%!'
-    Success: '%prefix%&aSuccess! &7You have claimed the ticket %ticket_id%, disallowing other moderators from altering it!!'
+    Broadcast: '%prefix%&f%ticket_claimedby% has claimed ticket &a#%ticket_id%&f!'
+    Success: '%prefix%&aSuccess! &7You have claimed the ticket &f#%ticket_id%&7, disallowing other moderators from altering it!'
     Failed: '%prefix%&cSorry! &7Seems like &f%ticket_claimedby%&7 has claimed this ticket, removing the ability for you to alter it!'
     Locked: '%prefix%&cWhoops! &7Looks like another moderator beat you to it! &fYou are not able to alter this ticket any longer!'
     Already: '%prefix%&bWoah! &7Looks like you have already claimed ticket #%ticket_id%!'
+  Unclaim:
+    Success: '%prefix%&aSuccess! &7You have unclaimed the ticket &f#%ticket_id%&7!'
+    Failed: '%prefix%&cSorry! &7Seems like you can''t unclaim a ticket you haven''t claimed!'
+    Already: '%prefix%&7Seems like ticket &f#%ticket_id%&7 is already unclaimed!'
+  Importance:
+    Success: '%prefix%&7Ticket #%ticket_id% has a new importance level of %ticket_importance%&7!'
 
 Placeholders:
   ## For more time formats, go here: https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html
@@ -142,13 +148,17 @@ Help:
   - '&6/%command% reload &f- &7Reloads the plugin'
   Claim: 
   - '&6/%command% claim <ticketID> &f- &7Claim a ticket to service'
+  Unclaim:
+  - '&6/%command% unclaim <ticketID> &f- &7Unclaim a ticket'
   Language:
   - '&6/%command% language <lang> &f- &7Change language and reload plugin'
+  Importance:
+  - '&6/%command% importance <ticketID> <1-5> &f- &7Change a tickets importance level'
 
 Usage:
   Report: '%prefix%&7Usage: &6/%command% <message>'
   Create: '%prefix%&7Usage: &6/%command% create <message>'
-  Close: '%prefix%&7Usage: &6/%command% close <ticketID>'
+  Close: '%prefix%&7Usage: &6/%command% close <ticketID> [resolved msg]'
   Open: '%prefix%&7Usage: &6/%command% open <ticketID>'
   Teleport: '%prefix%&7Usage: &6/%command% tp <ticketID>'
   View: '%prefix%&7Usage: &6/%command% view <ticketID>'
@@ -159,5 +169,7 @@ Usage:
   Delete: '%prefix%&7Usage: &6/%command% delete <ticketID>'
   Purge: '%prefix%&7Usage: &6/%command% purge <open/closed/all>'
   Claim: '%prefix%&7Usage: &6/%command% claim <ticketID>'
+  Unclaim: '%prefix%&7Usage: &6/%command% unclaim <ticketID>'
   Status: '%prefix%&7Usage: &6/%command% status [player]'
   Language: '%prefix%&7Usage: &6/%command% language <lang>'
+  Importance: '%prefix%&7Usage: &6/%command% importance <ticketID> <1-5>'
