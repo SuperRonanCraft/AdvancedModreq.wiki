@@ -33,7 +33,7 @@ Messages:
     Failed:
       Filter: '%prefix%&cUuuups! Sieht so aus, als ob das Wort %ticket_blacklisted% nicht erlaubt wäre!'
       Price: '%prefix%&cEs scheint so, als ob du nicht genug Geld zum erstellen eines Tickets hast! &7Du brauchst mindestens &e$%price%&7!'
-      Importance: 
+      Importance:
         Normal: '%prefix%&7Bitte wähle eine wichtigkeit, um dein Ticket zu senden!'
         Permission: '%prefix%&cUuuups! &7Sieht so aus, als ob du keine Rechte hast, eine wichtigkeit von %ticket_importance% zu wählen!'
       Category: '%prefix%&7Bitte wähle eine Kategorie, um dein Ticket zu senden!'
@@ -154,8 +154,14 @@ Help:
   - '&6/%command% purge <open/closed/all> &f- &7Entfernt Tickets mit dem angegebenen StatusInv'
   Reload:
   - '&6/%command% reload &f- &7Lädt das Plugin neu'
-  Claim: 
+  Claim:
   - '&6/%command% claim &f- &7Claim a ticket to service'
+  Unclaim:
+  - '&6/%command% unclaim <ticketID> &f- &7Unclaim a ticket'
+  Language:
+  - '&6/%command% language <lang> &f- &7Change language and reload plugin'
+  Importance:
+  - '&6/%command% importance <ticketID> <1-5> &f- &7Change a tickets importance level'
 
 Usage:
   Report: '%prefix%&7Verwendung: &6/%command% <Nachricht>'
@@ -171,5 +177,7 @@ Usage:
   Delete: '%prefix%&7Verwendung: &6/%command% delete <ticketID>'
   Purge: '%prefix%&7Verwendung: &6/%command% purge <open/closed/all>'
   Claim: '%prefix%&7Verwendung: &6/%command% claim <ticketID>'
+  Unclaim: '%prefix%&7Verwendung: &6/%command% unclaim <ticketID>'
   Status: '%prefix%&7Verwendung: &6/%command% status [player]'
-  Language: '%prefix%&7Usage: &6/%command% language <lang>'
+  Language: '%prefix%&7Verwendung: &6/%command% language <lang>'
+  Importance: '%prefix%&7Verwendung: &6/%command% importance <ticketID> <1-5>'

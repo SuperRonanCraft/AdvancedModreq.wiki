@@ -26,7 +26,7 @@ Messages:
     Failed:
       Filter: '%prefix%&c¡Vaya! Parece que la palabra %ticket_blacklisted% no está permitida!'
       Price: '%prefix%&cParece que no tienes suficiente dinero para crear un ticket! &7 Debes tener al menos &e$%price%&7!'
-      Importance: 
+      Importance:
         Normal: '%prefix%&7Por favor, seleccione un nivel de importancia para su boleto para enviar!'
         Permission: '%prefix%&c¡Vaya! &7Les parece que no se le permite seleccionar un nivel de importancia de %ticket_importance%'
       Category: '%prefix%&7Por favor, seleccione una categoría para enviar su billete!'
@@ -147,8 +147,14 @@ Help:
   - '&6/%command% purge <open/closed/all> &f- &7Purga boletos con el siguiente estado'
   Reload:
   - '&6/%command% reload &f- &7Recarga el complemento'
-  Claim: 
+  Claim:
   - '&6/%command% claim &f- &7Tomar un boleto para servicio'
+  Unclaim:
+  - '&6/%command% unclaim <ticketID> &f- &7Unclaim a ticket'
+  Language:
+  - '&6/%command% language <lang> &f- &7Change language and reload plugin'
+  Importance:
+  - '&6/%command% importance <ticketID> <1-5> &f- &7Change a tickets importance level'
 
 Usage:
   Report: '%prefix%&7Usage: &6/%command% <mensaje>'
@@ -164,5 +170,7 @@ Usage:
   Delete: '%prefix%&7Uso: &6/%command% delete <ticketID>'
   Purge: '%prefix%&7Uso: &6/%command% purge <open/closed/all>'
   Claim: '%prefix%&7Uso: &6/%command% claim <ticketID>'
-  Status: '%prefix%&7Use: &6/%command% status [player]'
-  Language: '%prefix%&7Usage: &6/%command% language <lang>'
+  Unclaim: '%prefix%&7Uso: &6/%command% unclaim <ticketID>'
+  Status: '%prefix%&7Uso: &6/%command% status [player]'
+  Language: '%prefix%&7Uso: &6/%command% language <lang>'
+  Importance: '%prefix%&7Uso: &6/%command% importance <ticketID> <1-5>'

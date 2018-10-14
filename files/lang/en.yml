@@ -10,7 +10,7 @@ Messages:
     Player: '%prefix%&cError! Invalid Player id %player%'
     Ticket: '%prefix%&cError! Invalid Ticket id #%ticket_id%'
     Level: '%prefix%&cError! &7Please use an integer ranging from 1-5! &81 being low, 5 being high!'
-  NoPermission: '%prefix%&cSorry! &7You don''t have permission to do this!' 
+  NoPermission: '%prefix%&cSorry! &7You don''t have permission to do this!'
   TooShort: '%prefix%&cSorry! Your request must be longer than %amount% words!'
   Rating:
     NotResolved: '%prefix%&cError! &7This ticket is not yet resolved!'
@@ -25,7 +25,7 @@ Messages:
     Failed:
       Filter: '%prefix%&cWhoops! Looks like the word %ticket_blacklisted% is not allowed!'
       Price: '%prefix%&cLooks like you don''t have enough money to create a ticket! &7You must have at least &e$%price%&7!'
-      Importance: 
+      Importance:
         Normal: '%prefix%&7Please select an importance level for your ticket to submit!'
         Permission: '%prefix%&cWhoops! &7Looks like you are not allowed to select an importance level of %ticket_importance%'
       Category: '%prefix%&7Please select a category to submit your ticket!'
@@ -146,7 +146,7 @@ Help:
   - '&6/%command% purge <open/closed/all> &f- &7Purges tickets with the following status'
   Reload:
   - '&6/%command% reload &f- &7Reloads the plugin'
-  Claim: 
+  Claim:
   - '&6/%command% claim <ticketID> &f- &7Claim a ticket to service'
   Unclaim:
   - '&6/%command% unclaim <ticketID> &f- &7Unclaim a ticket'
