@@ -6,7 +6,7 @@ The "chidlren" node means what other permissions are also included in the parent
 Just add "advancedmodreq.*" get give a player ALL permission to the plugin :)
 
 
-```
+```yaml
   advancedmodreq.*:
     children:
       advancedmodreq.use: true
@@ -137,3 +137,4 @@ Just add "advancedmodreq.*" get give a player ALL permission to the plugin :)
     description: Notify player if a new ticket was created
   advancedmodreq.notifications.claimed:
     description: Notify player if a ticket was claimed
+```
