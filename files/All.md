@@ -1,7 +1,7 @@
 Here's the full default file list of AdvancedModreq!
 
 ## Available Files ##
-- [Config](config.yml)
+- [Config](../files/config.yml)
 - [Discord](files/discord.yml)
 - [Menu](files/menu.yml)
 - [MySQL](files/mysql.yml)
