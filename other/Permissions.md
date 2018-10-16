@@ -11,10 +11,12 @@ Just add "advancedmodreq.*" get give a player ALL permission to the plugin :)
   advancedmodreq.use:
     description: Use plugin
     default: true
+  #/Modreq reload
   advancedmodreq.reload:
     description: Reload plugin
   advancedmodreq.updater:
     description: Get notification if there is an update for AdvancedModreq
+  #/Modreq language <lang>
   advancedmodreq.language:
     description: Change the language
   advancedmodreq.*:
