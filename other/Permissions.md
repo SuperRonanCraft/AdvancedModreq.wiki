@@ -21,81 +21,86 @@ Just add "advancedmodreq.*" get give a player ALL permission to the plugin :)
     children:
       advancedmodreq.use: true
       advancedmodreq.reload: true
-      advancedmodreq.tickets.*: true
-      advancedmodreq.tickets.claim.override: true
-      advancedmodreq.purge.*: true
-      advancedmodreq.notifications.*: true
       advancedmodreq.updater: true
       advancedmodreq.language: true
+      advancedmodreq.tickets.*: true
+      advancedmodreq.purge.*: true
+      advancedmodreq.importance.*: true
+      advancedmodreq.notifications.*: true
   advancedmodreq.tickets.*:
     children:
-      advancedmodreq.tickets.create: true
       advancedmodreq.tickets.status: true
+      advancedmodreq.tickets.status.own: true
       advancedmodreq.tickets.reply: true
       advancedmodreq.tickets.reply.own: true
+      advancedmodreq.tickets.flag: true
       advancedmodreq.tickets.open: true
       advancedmodreq.tickets.close: true
       advancedmodreq.tickets.tp: true
-      advancedmodreq.tickets.flag: true
-      advancedmodreq.tickets.status.other: true
+      advancedmodreq.tickets.list.*: true
+      advancedmodreq.tickets.importance: true
       advancedmodreq.tickets.delete: true
       advancedmodreq.tickets.claim: true
-      advancedmodreq.tickets.view.*: true
-      advancedmodreq.tickets.list.*: true
-      advancedmodreq.tickets.purge.*: true
+      advancedmodreq.tickets.claim.override: true
+      advancedmodreq.tickets.create: true
+  #/Modreq status
+  advancedmodreq.tickets.status:
+    description: View all personal ticket status' from other players
+  advancedmodreq.tickets.status.own:
+    description: View all personal ticket status'
+    default: true
+  #/Modreq reply <ticket> <message>
+  advancedmodreq.tickets.reply:
+    description: Reply to another players ticket
+  advancedmodreq.tickets.reply.own:
+    description: Reply to a personal ticket
+    default: true
+  #/Modreq flag <ticket>
+  advancedmodreq.tickets.flag:
+    description: Ability to flag a ticket
+  #/Modreq open <ticket>
+  advancedmodreq.tickets.open:
+    description: Re-open a ticket
+  #/Modreq close <ticket>
+  advancedmodreq.tickets.close:
+    description: Close a ticket
+  #/Modreq teleport <ticket>
+  advancedmodreq.tickets.tp:
+    description: Teleport to a tickets creation location
+  #/Modreq view <ticket>
+  advancedmodreq.tickets.view.opened:
+    description: View an open ticket
+  advancedmodreq.tickets.view.closed:
+    description: View a closed ticket
   advancedmodreq.tickets.view.*:
     children:
       advancedmodreq.tickets.view.opened: true
+      advancedmodreq.tickets.view.closed: true
+  #/Modreq list <all/close/open/flag> [chat]
+  advancedmodreq.tickets.list.opened:
+    description: List and View all open tickets
+    children:
+      advancedmodreq.tickets.view.opened: true
+  advancedmodreq.tickets.list.closed:
+    description: List and View all closed tickets
+    children:
       advancedmodreq.tickets.view.closed: true
   advancedmodreq.tickets.list.*:
     children:
       advancedmodreq.tickets.list.opened: true
       advancedmodreq.tickets.list.closed: true
-  advancedmodreq.tickets.create:
-    description: Make a ticket request
-    default: true
-  advancedmodreq.tickets.status:
-    description: View all personal tickets
-    default: true
-  advancedmodreq.tickets.status.other:
-    description: View all personal tickets from another player
-  advancedmodreq.tickets.reply:
-    description: Reply to a ticket
-  advancedmodreq.tickets.reply.own:
-    description: Reply to a ticket you own
-  advancedmodreq.tickets.flag:
-    description: Ability to flag a ticket
-  advancedmodreq.tickets.open:
-    description: Re-Open a ticket
-  advancedmodreq.tickets.close:
-    description: Close a ticket
-  advancedmodreq.tickets.tp:
-    description: Teleport to a tickets original location
-  advancedmodreq.tickets.view.opened:
-    description: View an open tickets
-  advancedmodreq.tickets.view.closed:
-    description: View a closed tickets
-  advancedmodreq.tickets.list.opened:
-    description: View all open tickets
-    children:
-      advancedmodreq.tickets.view.opened: true
-  advancedmodreq.tickets.list.closed:
-    description: View all closed tickets
-    children:
-      advancedmodreq.tickets.view.closed: true
+  #/Modreq importance <ticket> <1-5>
   advancedmodreq.tickets.importance:
-    description: Set the importance level of a ticket, can set based off the importance permissions the player has
+    description: Set the importance level of a ticket, requires "...importance.1-5"
+  #/Modreq delete <ticket>
   advancedmodreq.tickets.delete:
     description: Delete a ticket
-  advancedmodreq.tickets.claim.*:
-    children:
-      advancedmodreq.tickets.claim: true
-      advancedmodreq.tickets.claim.override: true
+  #/Modreq claim <ticket>
   advancedmodreq.tickets.claim:
     description: Claim a ticket, disallowing others from altering it
   advancedmodreq.tickets.claim.override:
     description: Claim an already claimed ticket
-  #PURGE
+  #/Modreq purge <all/close/open>
   advancedmodreq.purge.*:
     children:
       advancedmodreq.purge.opened: true
@@ -109,9 +114,12 @@ Just add "advancedmodreq.*" get give a player ALL permission to the plugin :)
     description: Purge all tickets
   advancedmodreq.staff.notification:
     description: Get a notification when a player makes a new ticket
-  #IMPORTANCE
+  #/Modreq create <message> and/or /Report <message>
+  advancedmodreq.tickets.create:
+    description: Make a ticket request
+    default: true
   advancedmodreq.importance.*:
-    description: Be able to rate any importance level, use #'s (1-5) instead of '*' for an allowed value! (Must add one for each)
+    description: Be able to create/edit a ticket with the specific importance level
     children:
       advancedmodreq.importance.1: true
       advancedmodreq.importance.2: true
@@ -129,13 +137,6 @@ Just add "advancedmodreq.*" get give a player ALL permission to the plugin :)
   advancedmodreq.importance.5:
     description: Ability to make a level 5 ticket
   #NOTIFICATIONS
-  advancedmodreq.notifications.*:
-    children:
-      advancedmodreq.notifications.opened: true
-      advancedmodreq.notifications.player: true
-      advancedmodreq.notifications.flagged: true
-      advancedmodreq.notifications.new: true
-      advancedmodreq.notifications.claimed: true
   advancedmodreq.notifications.player:
     description: Notify player of any updated tickets
     default: true
@@ -147,4 +148,11 @@ Just add "advancedmodreq.*" get give a player ALL permission to the plugin :)
     description: Notify player if a new ticket was created
   advancedmodreq.notifications.claimed:
     description: Notify player if a ticket was claimed
+  advancedmodreq.notifications.*:
+    children:
+      advancedmodreq.notifications.player: true
+      advancedmodreq.notifications.opened: true
+      advancedmodreq.notifications.flagged: true
+      advancedmodreq.notifications.new: true
+      advancedmodreq.notifications.claimed: true
 ```
