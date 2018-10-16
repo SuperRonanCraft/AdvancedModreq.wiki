@@ -6,7 +6,17 @@ The "chidlren" node means what other permissions are also included in the parent
 Just add "advancedmodreq.*" get give a player ALL permission to the plugin :)
 
 
-```
+```yaml
+  #CORE
+  advancedmodreq.use:
+    description: Use plugin
+    default: true
+  advancedmodreq.reload:
+    description: Reload plugin
+  advancedmodreq.updater:
+    description: Get notification if there is an update for AdvancedModreq
+  advancedmodreq.language:
+    description: Change the language
   advancedmodreq.*:
     children:
       advancedmodreq.use: true
@@ -31,6 +41,8 @@ Just add "advancedmodreq.*" get give a player ALL permission to the plugin :)
       advancedmodreq.tickets.delete: true
       advancedmodreq.tickets.claim: true
       advancedmodreq.tickets.view.*: true
+      advancedmodreq.tickets.list.*: true
+      advancedmodreq.tickets.purge.*: true
   advancedmodreq.tickets.view.*:
     children:
       advancedmodreq.tickets.view.opened: true
@@ -39,25 +51,6 @@ Just add "advancedmodreq.*" get give a player ALL permission to the plugin :)
     children:
       advancedmodreq.tickets.list.opened: true
       advancedmodreq.tickets.list.closed: true
-  advancedmodreq.purge.*:
-    children:
-      advancedmodreq.purge.opened: true
-      advancedmodreq.purge.closed: true
-      advancedmodreq.purge.all: true
-  advancedmodreq.notifications.*:
-    children:
-      advancedmodreq.notifications.opened: true
-      advancedmodreq.notifications.player: true
-      advancedmodreq.notifications.flagged: true
-      advancedmodreq.notifications.new: true
-      advancedmodreq.notifications.claimed: true
-  advancedmodreq.use:
-    description: Use plugin
-    default: true
-  advancedmodreq.tickets.claim:
-    description: Claim a ticket, disallowing others from altering it
-  advancedmodreq.tickets.claim.override:
-    description: Claim an already claimed ticket
   advancedmodreq.tickets.create:
     description: Make a ticket request
     default: true
@@ -90,8 +83,24 @@ Just add "advancedmodreq.*" get give a player ALL permission to the plugin :)
     description: View all closed tickets
     children:
       advancedmodreq.tickets.view.closed: true
+  advancedmodreq.tickets.importance:
+    description: Set the importance level of a ticket, can set based off the importance permissions the player has
   advancedmodreq.tickets.delete:
     description: Delete a ticket
+  advancedmodreq.tickets.claim.*:
+    children:
+      advancedmodreq.tickets.claim: true
+      advancedmodreq.tickets.claim.override: true
+  advancedmodreq.tickets.claim:
+    description: Claim a ticket, disallowing others from altering it
+  advancedmodreq.tickets.claim.override:
+    description: Claim an already claimed ticket
+  #PURGE
+  advancedmodreq.purge.*:
+    children:
+      advancedmodreq.purge.opened: true
+      advancedmodreq.purge.closed: true
+      advancedmodreq.purge.all: true
   advancedmodreq.purge.opened:
     description: Purge all opened tickets
   advancedmodreq.purge.closed:
@@ -100,12 +109,7 @@ Just add "advancedmodreq.*" get give a player ALL permission to the plugin :)
     description: Purge all tickets
   advancedmodreq.staff.notification:
     description: Get a notification when a player makes a new ticket
-  advancedmodreq.reload:
-    description: Reload plugin
-  advancedmodreq.updater:
-    description: Get notification if there is an update for AdvancedModreq
-  advancedmodreq.language:
-    description: Change the language
+  #IMPORTANCE
   advancedmodreq.importance.*:
     description: Be able to rate any importance level, use #'s (1-5) instead of '*' for an allowed value! (Must add one for each)
     children:
@@ -124,8 +128,14 @@ Just add "advancedmodreq.*" get give a player ALL permission to the plugin :)
     description: Ability to make a level 4 ticket
   advancedmodreq.importance.5:
     description: Ability to make a level 5 ticket
-  advancedmodreq.tickets.importance:
-    description: Set the importance level of a ticket, can set based off the importance permissions the player has
+  #NOTIFICATIONS
+  advancedmodreq.notifications.*:
+    children:
+      advancedmodreq.notifications.opened: true
+      advancedmodreq.notifications.player: true
+      advancedmodreq.notifications.flagged: true
+      advancedmodreq.notifications.new: true
+      advancedmodreq.notifications.claimed: true
   advancedmodreq.notifications.player:
     description: Notify player of any updated tickets
     default: true
@@ -137,3 +147,4 @@ Just add "advancedmodreq.*" get give a player ALL permission to the plugin :)
     description: Notify player if a new ticket was created
   advancedmodreq.notifications.claimed:
     description: Notify player if a ticket was claimed
+```

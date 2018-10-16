@@ -120,7 +120,7 @@ Help:
   Create:
   - '&6/%command% create <message> &f- &7Abre un boleto'
   Status:
-  - '&6/%command% status &f- &7Ver el estado de su boleto'
+  - '&6/%command% status [player] &f- &7Ver el estado de su boleto'
   Replies:
   - '&6/%command% replies <ticketID> &f- &7Ver todas las respuestas de un boleto'
   Categories:
@@ -171,6 +171,6 @@ Usage:
   Purge: '%prefix%&7Uso: &6/%command% purge <open/closed/all>'
   Claim: '%prefix%&7Uso: &6/%command% claim <ticketID>'
   Unclaim: '%prefix%&7Uso: &6/%command% unclaim <ticketID>'
-  Status: '%prefix%&7Uso: &6/%command% status [player]'
+  Status: '%prefix%&7Uso: &6/%command% status'
   Language: '%prefix%&7Uso: &6/%command% language <lang>'
   Importance: '%prefix%&7Uso: &6/%command% importance <ticketID> <1-5>'

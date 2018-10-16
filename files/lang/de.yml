@@ -127,7 +127,7 @@ Help:
   Create:
   - '&6/%command% create <message> &f- &7Erstellt ein Ticket'
   Status:
-  - '&6/%command% status &f- &7Zeigt dein Ticket-StatusInv'
+  - '&6/%command% status [player] &f- &7Zeigt dein Ticket-StatusInv'
   Replies:
   - '&6/%command% replies <ticketID> &f- &7Zeigt alle Antworten eines Tickets'
   Categories:
@@ -178,6 +178,6 @@ Usage:
   Purge: '%prefix%&7Verwendung: &6/%command% purge <open/closed/all>'
   Claim: '%prefix%&7Verwendung: &6/%command% claim <ticketID>'
   Unclaim: '%prefix%&7Verwendung: &6/%command% unclaim <ticketID>'
-  Status: '%prefix%&7Verwendung: &6/%command% status [player]'
+  Status: '%prefix%&7Verwendung: &6/%command% status'
   Language: '%prefix%&7Verwendung: &6/%command% language <lang>'
   Importance: '%prefix%&7Verwendung: &6/%command% importance <ticketID> <1-5>'
