@@ -47,9 +47,9 @@ Just add "advancedmodreq.*" get give a player ALL permission to the plugin :)
       advancedmodreq.tickets.create: true
   #/Modreq status
   advancedmodreq.tickets.status:
-    description: View all personal ticket status' from other players
+    description: View all personal ticket status' and replies from other players
   advancedmodreq.tickets.status.own:
-    description: View all personal ticket status'
+    description: View all personal ticket status' and replies
     default: true
   #/Modreq reply <ticket> <message>
   advancedmodreq.tickets.reply:
