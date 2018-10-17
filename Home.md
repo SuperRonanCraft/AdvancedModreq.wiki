@@ -13,5 +13,5 @@ This wiki will help you on how to create a menu and adding stuff like items with
    * [All Files](All): View every default file
 
 <p align="center">
-  <p><a href="https://discord.gg/011FSqSDe1KB4C1hX"><img src="https://img.shields.io/discord/182633513474850818.svg" alt="Discord" /></a></p>
+  <a href="https://discord.gg/011FSqSDe1KB4C1hX"><img src="https://img.shields.io/discord/182633513474850818.svg" alt="Discord" /></a>
 </p>
