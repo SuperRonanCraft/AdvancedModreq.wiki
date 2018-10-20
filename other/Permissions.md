@@ -157,4 +157,7 @@ Just add "advancedmodreq.*" get give a player ALL permission to the plugin :)
       advancedmodreq.notifications.flagged: true
       advancedmodreq.notifications.new: true
       advancedmodreq.notifications.claimed: true
+  #SIGNS
+    advancedmodreq.signs.create:
+      description: Ability to create a command sign
 ```
