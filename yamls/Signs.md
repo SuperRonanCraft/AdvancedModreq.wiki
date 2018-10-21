@@ -29,4 +29,4 @@ Basic Signs settings
   * #### Title ####
     What the first line should be changed to and to look for
 
-![Signs](https://i.imgur.com/Ozt4shr.gif)
+<img src="files/images/AdvancedModreqSIGNS2" width="200px">
