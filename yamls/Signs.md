@@ -29,4 +29,4 @@ Basic Signs settings
   * #### Title ####
     What the first line should be changed to and to look for
 
-<img src="https://i.imgur.com/Ozt4shr.gif" width="400">
+<img src="https://i.imgur.com/Ozt4shr.gif?raw=true" width="400">
