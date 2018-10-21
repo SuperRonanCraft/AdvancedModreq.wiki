@@ -29,4 +29,4 @@ Basic Signs settings
   * #### Title ####
     What the first line should be changed to and to look for
 
-![Imgur](https://i.imgur.com/Ozt4shr.gifv)
+![Signs](https://i.imgur.com/Ozt4shr.gif)
