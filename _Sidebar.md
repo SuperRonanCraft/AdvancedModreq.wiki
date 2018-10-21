@@ -5,6 +5,7 @@
    * [MySQL](MySQL)
    * [Discord](Discord)
    * [Signs](Signs)
+   * [Menu](#Menu)
 ***
 ## Other Resources
    * [Permissions](Permissions)
