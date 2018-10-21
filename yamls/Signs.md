@@ -29,4 +29,4 @@ Basic Signs settings
   * #### Title ####
     What the first line should be changed to and to look for
 
-<img src="files/images/AdvancedModreqSIGNS2" width="200px"> 
+<img src="files/images/AdvancedModreqSIGNS2.gif" width="200px"> 
