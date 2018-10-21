@@ -87,6 +87,8 @@ Messages:
     Already: '%prefix%&7Seems like ticket &f#%ticket_id%&7 is already unclaimed!'
   Importance:
     Success: '%prefix%&7Ticket #%ticket_id% has a new importance level of %ticket_importance%&7!'
+  Signs:
+    Created: '%prefix%&7Command sign has been created! &7Command is... "&f/amr %command%&7"'
 
 Placeholders:
   ## For more time formats, go here: https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html
@@ -119,7 +121,7 @@ Help:
   Create:
   - '&6/%command% create <message> &f- &7Opens a ticket'
   Status:
-  - '&6/%command% status &f- &7View your ticket status'''
+  - '&6/%command% status [player] &f- &7View your ticket status'''
   Replies:
   - '&6/%command% replies <ticketID> &f- &7View all replies for a ticket'
   Categories:

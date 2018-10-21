@@ -33,7 +33,7 @@ Messages:
     Failed:
       Filter: '%prefix%&cUuuups! Sieht so aus, als ob das Wort %ticket_blacklisted% nicht erlaubt wäre!'
       Price: '%prefix%&cEs scheint so, als ob du nicht genug Geld zum erstellen eines Tickets hast! &7Du brauchst mindestens &e$%price%&7!'
-      Importance:
+      Importance: 
         Normal: '%prefix%&7Bitte wähle eine wichtigkeit, um dein Ticket zu senden!'
         Permission: '%prefix%&cUuuups! &7Sieht so aus, als ob du keine Rechte hast, eine wichtigkeit von %ticket_importance% zu wählen!'
       Category: '%prefix%&7Bitte wähle eine Kategorie, um dein Ticket zu senden!'
@@ -95,6 +95,8 @@ Messages:
     Already: '%prefix%&7Seems like ticket &f#%ticket_id%&7 is already unclaimed!'
   Importance:
     Success: '%prefix%&7Ticket #%ticket_id% has a new importance level of %ticket_importance%&7!'
+  Signs:
+    Created: '%prefix%&7Command sign has been created! &7Command is... "&f/amr %command%&7"'
 
 Placeholders:
   ## Für weitere Zeitformate, besuche: https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html
@@ -127,7 +129,7 @@ Help:
   Create:
   - '&6/%command% create <message> &f- &7Erstellt ein Ticket'
   Status:
-  - '&6/%command% status [player] &f- &7Zeigt dein Ticket-StatusInv'
+  - '&6/%command% status &f- &7Zeigt dein Ticket-StatusInv'
   Replies:
   - '&6/%command% replies <ticketID> &f- &7Zeigt alle Antworten eines Tickets'
   Categories:
@@ -154,7 +156,7 @@ Help:
   - '&6/%command% purge <open/closed/all> &f- &7Entfernt Tickets mit dem angegebenen StatusInv'
   Reload:
   - '&6/%command% reload &f- &7Lädt das Plugin neu'
-  Claim:
+  Claim: 
   - '&6/%command% claim &f- &7Claim a ticket to service'
   Unclaim:
   - '&6/%command% unclaim <ticketID> &f- &7Unclaim a ticket'
@@ -178,6 +180,6 @@ Usage:
   Purge: '%prefix%&7Verwendung: &6/%command% purge <open/closed/all>'
   Claim: '%prefix%&7Verwendung: &6/%command% claim <ticketID>'
   Unclaim: '%prefix%&7Verwendung: &6/%command% unclaim <ticketID>'
-  Status: '%prefix%&7Verwendung: &6/%command% status'
+  Status: '%prefix%&7Verwendung: &6/%command% status [player]'
   Language: '%prefix%&7Verwendung: &6/%command% language <lang>'
   Importance: '%prefix%&7Verwendung: &6/%command% importance <ticketID> <1-5>'
