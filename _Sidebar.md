@@ -4,6 +4,7 @@
    * [Config](Config)
    * [MySQL](MySQL)
    * [Discord](Discord)
+   * [Signs](Signs)
 ***
 ## Other Resources
    * [Permissions](Permissions)
