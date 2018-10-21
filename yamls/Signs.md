@@ -27,3 +27,7 @@ Basic Signs settings
 
   * #### Title ####
     What the first line should be changed to and to look for
+    
+<img src="https://i.imgur.com/fJpw1qD.gif"
+     alt="Signs"
+     style="float: left; margin-right: 10px;" />
