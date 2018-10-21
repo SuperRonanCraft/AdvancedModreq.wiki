@@ -24,6 +24,7 @@ Examples:
 - 25 Red Wool = `wool:14:25`  
 - Item With Placeholders = `stained_glass:%ticket_importance%:%ticket_rating%`
 
+---
 #### File Configuration ####
 ### List ###
 Configuration section for the command `/amr list [open/close/all/flag] [chat]`
