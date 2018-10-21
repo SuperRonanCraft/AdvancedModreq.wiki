@@ -28,5 +28,5 @@ Basic Signs settings
 
   * #### Title ####
     What the first line should be changed to and to look for
-    
+
 ![Signs](https://i.imgur.com/fJpw1qD.gif)
