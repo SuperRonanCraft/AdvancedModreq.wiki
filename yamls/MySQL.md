@@ -14,7 +14,7 @@ Basic mysql settings to set the host/port etc.
   enabled: false
   host: 'localhost' #The ip/host of the database
   port: 3306 #Default port is 3306
-  database: 'root' #The database name to write/read from
+  database: 'root' #The database name to write/read from 
   tablePrefix: 'AM_' #Prefix of the table should start with
   username: 'root' #Username of database
   password: 'password' #Password
