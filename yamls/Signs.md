@@ -1,4 +1,5 @@
-Here's some implementation methods on how to implement this plugin 
+Here's the full description of every part of the signs file!
+Need the default file? Get it [here](files/signs.yml)
 
 ## Summary ##
 - [How to Create](#how-to-create)
