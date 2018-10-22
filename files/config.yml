@@ -8,7 +8,7 @@ Language-File: 'en.yml'
 
 Settings:
   MinimumWords: 5
-  # How many characters should we cut off the messages in the "%ticket_msg%" of the "%ticket_resolved_msg%" placeholders
+  # How many characters should we cut off the files in the "%ticket_msg%" of the "%ticket_resolved_msg%" placeholders
   MessageCutOff:
     Max: 32
     Suffix: '...'

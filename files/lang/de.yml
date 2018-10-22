@@ -147,7 +147,7 @@ Help:
   Rate:
   - '&6/%command% rate <ticketID> <1-5> &f- &7Bewertet ein Ticket nach deiner Erfahrung, wenn es gelöst wurde'
   Flag:
-  - '&6/%command% flag <ticketID> &f- &(Un)Markiert ein Ticket, um Team-Mitgliedern mitzuteilen, wenn es geöffnet/geschlossen wird!'
+  - '&6/%command% flag <ticketID> &f- &7(Un)Markiert ein Ticket, um Team-Mitgliedern mitzuteilen, wenn es geöffnet/geschlossen wird!'
   Reply:
   - '&6/%command% reply <ticketID> <Nachricht> &f- &7Antworte auf ein offenes Ticket'
   Delete:

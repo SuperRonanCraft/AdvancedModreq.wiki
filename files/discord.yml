@@ -1,7 +1,7 @@
 ##Enabled DiscordSRV
 ChannelId: "123123123123" ##The id of the channel you wish to broadcast to
 Enabled: false
-##Broadcast messages to Bukkit as well as Discord for the sake of debugging (Formatting will not exist)
+##Broadcast files to Bukkit as well as Discord for the sake of debugging (Formatting will not exist)
 Debug: false
 
 Notifications:
