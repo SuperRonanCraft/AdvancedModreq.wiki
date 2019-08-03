@@ -28,6 +28,10 @@ Settings:
     - 'dumb'
     - 'stupid'
     - 'crap'
+  Cooldown: # Amount of time between making new tickets
+    Enabled: true
+    Time: 5 # In minutes
+  Debug: false
       
 Notifications:
   ## Notification when a ticket is closed and the player is online
@@ -68,10 +72,19 @@ Notifications:
     Enabled: true
     Sound: 'BLOCK_ANVIL_USE'
 
+Economy:
+  Enabled: false
+  Price: 25
+
+Alias:
+  Enabled: false
+  List:
+  - 'report'
+
 Category:
   Enabled: true
   Categories:
-    ## Add your own custom CategoriesInv!
+    ## Add your own custom Categories!
     - Griefing:
       ## Description is the list that pops up when typing "/modreq categories" (Disabled if categories are disabled)
         Description:
@@ -85,6 +98,18 @@ Category:
         Importance: 0 ## Players can still chose an importance level!
         Item: 'anvil'
 
-Economy:
-  Enabled: false
-  Price: 25
+Template:
+  Enabled: true
+  Templates:
+  ## Add your own custom Templates!
+  - Grief:
+      ## Auto populated fields
+      Message: 'I just witnessed a griefer, please come help! Using a template'
+      Importance: 0
+      Item: 'diamond_pickaxe'
+      Category: 'Griefing'
+  - Cheater:
+      Message: 'There is a cheater on the server! Using a template'
+      Importance: 5
+      Item: 'feather'
+      Category: 'Cheater'

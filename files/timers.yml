@@ -8,6 +8,8 @@ Purge:
   DeleteOpened: false
   ## Delete a ticket even if it's still flagged?
   DeleteFlagged: false
+  ## Get a notification in console how much tickets where deleted
+  Debug: false
 Notifications: ##Permission to recieve message is 'advancedmodreq.notifications.opened' or 'advancedmodreq.notifications.flagged'
   Enabled: true
   ##The Delay in minutes before notifying staff about tickets
@@ -17,7 +19,7 @@ Notifications: ##Permission to recieve message is 'advancedmodreq.notifications.
   ## Nofity about Flagged tickets
   Flagged: true
   Messages:
-    Openned:
+    Opened:
     - '&7- &5&lAlert &7-'
     - '%prefix%&eHey Staff! &cThere are currently &a%tickets%&c open tickets that need attention!'
     Flagged:

@@ -6,8 +6,9 @@ Need the default file? Get it [here](files/config.yml)
 - [Language-File](#language-file)
 - [Settings](#settings)
 - [Notifications](#notifications)
-- [Category](#category)
 - [Economy](#economy)
+- [Category](#category)
+- [Template](#template)
 
 ---
 ### Disable-Updater ###
@@ -60,6 +61,8 @@ Basic Plugin settings that can be disabled/changed
           - stupid
           - crap
       ```
+  * #### Debug ####
+    Enable the debugger, allowing in-depth errors or loading procedures
 ---
 ### Notifications ###
 Enable a notification when the specified ticket event happens, and what sound to play
@@ -69,6 +72,15 @@ Notifications:
     Enabled: true
     Sound: 'Any sound at https://www.spigotmc.org/wiki/cc-sounds-list/'
 ```
+
+---
+### Economy ###
+Make a ticket cost some cash to create a submission
+
+  * #### Enabled ####
+    Enable the Economy system?
+  * #### Price ####
+    The price of a ticket submission  
 
 ---
 ### Category ###
@@ -95,12 +107,24 @@ Tickets can have a category type to organize situations
       ```
 
 ---
-### Economy ###
-Make a ticket cost some cash to create a submission
+### Template ###
+Tickets can have a category type to organize situations
 
   * #### Enabled ####
-    Enable the Economy system?
-  * #### Price ####
-    The price of a ticket submission  
+    Enable the Templates system?  
 
-  
+  * #### Templates ####
+    Create a custom template with it's name as the section  
+    Example:
+      ```yaml
+        Templates:
+          - Grief:
+              Message: 'I just witnessed a griefer, please come help! Using a template'
+              Importance: 0 #An importance level of 0 or NONE will allow the player to choose an importance level
+              Item: 'diamond_pickaxe'
+              Category: 'Griefing' #Forced category to put this template in
+          - <CUSTOMTEMPLATENAME2>:
+              Message: 'I just witnessed a robbery, bob help!'
+              Item: 'beacon'
+              #No category will allow the player to choose a category
+      ```

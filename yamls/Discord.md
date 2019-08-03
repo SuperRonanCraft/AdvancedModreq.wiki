@@ -4,15 +4,48 @@ Here's the full discord file and it's description of each section!
 Need the default file? Get it [here](files/discord.yml)
 
 ## Summary ##
-- [ChannelId](#channelid)
+- [Channels](#channels)
 - [Enabled](#enabled)
 - [Debug](#debug)
 - [Notifications](#notifications)
 - [Messages](#messages)
 
 ---
-### ChannelId ###
-The ChannelId of whioh you'd like to send notification messages to.
+### Channels ###
+Route a ticket with certain criterias to certain discord channels
+
+  * #### Default ####
+    The default channel to send notifications to
+
+  * #### Importance ####
+      Create list of channels if a ticket is in a certain importance 
+    
+    * ##### Enabled #####
+      Enable the importance based channels
+    
+    * ##### Importance #####
+        Example:
+      ```yaml
+        Importance:
+          - 1: '123123123123123123' #Channel for importance level 1 tickets
+          - 2: '312312312321321321' #Channel for importance level 2 tickets
+      ```
+  * #### Category ####
+    Create list of channels if a ticket is a certain channel  
+    
+    * ##### Enabled #####
+      Enable the category based channels
+    
+    * ##### Priority #####
+      Give priority to Categories rather than the importance level for channel selection
+    
+    * ##### Category #####
+      Example:
+      ```yaml
+        Category:
+          - Griefing: '123123123123123123' #Channel for Griefing Category tickets
+          - Other: '123123123' #Channel for Other Category tickets
+      ```
 
 ---
 ### Enabled ###

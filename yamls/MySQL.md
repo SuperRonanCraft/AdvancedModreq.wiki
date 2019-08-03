@@ -6,6 +6,7 @@ Need the default file? Get it [here](files/mysql.yml)
 - [Timer](#timer)
 - [Debug](#debug)
 - [DownloadOnReload](#downloadonreload)
+- [Multi-Server](#multi-server)
 
 ### MySQL
 Basic mysql settings to set the host/port etc.
@@ -38,3 +39,12 @@ Set whether or not to send MySQL debugging messages to the console
 ### DownloadOnReload ###
 Reload the database/tickets on every reload? "false" by default as large databases can cause lag!  
 
+---
+### Multi-Server ###
+Have multiple servers and you'd like to teleport to a ticket bungee server? Set it up here!
+
+  * #### Enabled ####
+    Enable the multi-server config?
+  
+  * #### Name ####
+    The name of ***this*** servers bungee id

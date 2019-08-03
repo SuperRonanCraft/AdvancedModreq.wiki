@@ -13,3 +13,6 @@ Timer:
 Debug: false
 ## Re-load the database/tickets on every reload? "false" by default as large databases can cause lag!
 DownloadOnReload: false
+Multi-Server: ##Used when there's multiple servers and want to teleport to that server
+  Enabled: false
+  Name: "main"

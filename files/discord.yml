@@ -1,8 +1,18 @@
 ##Enabled DiscordSRV
-ChannelId: "123123123123" ##The id of the channel you wish to broadcast to
+Channels:
+  Default: "123123123123" ##The id of the channel you wish to broadcast to
+  Importance:
+    Enabled: false
+    Importance: #Custom channel id per importance id, else, default
+      - 1: "3123"
+  Category:
+    Priority: false #Will take importance first over category
+    Enabled: false
+    Category:
+      - Grief: "123"
+      - Other: "321"
+
 Enabled: false
-##Broadcast files to Bukkit as well as Discord for the sake of debugging (Formatting will not exist)
-Debug: false
 
 Notifications:
   Closed:
@@ -39,7 +49,7 @@ Messages:
     - '***Ticket InfoInv:***'
     - '**Author**: %ticket_player%'
     - '**Message**: %ticket_msg%'
-    - '**ImportanceInv**: %ticket_importance%'
+    - '**Importance**: %ticket_importance%'
     - '**Category**: %ticket_category%'
     - '~~                                                              ~~'
   Reply:
@@ -48,8 +58,8 @@ Messages:
       - '**There is a new reply to the ticket #%ticket_id% by the author %ticket_replier%!**'
       - '***Ticket InfoInv:***'
       - '**Message**: %ticket_reply_msg%'
-      - '**RepliesInv**: %ticket_replies%'
-      - '**ImportanceInv**: %ticket_importance%'
+      - '**Replies**: %ticket_replies%'
+      - '**Importance**: %ticket_importance%'
       - '**Category**: %ticket_category%'
       - '~~                                                              ~~'
     Other:
@@ -57,8 +67,8 @@ Messages:
       - '**There is a new reply to ticket #%ticket_id% by %ticket_replies%**'
       - '***Ticket InfoInv:***'
       - '**Message**: %ticket_reply_msg%'
-      - '**RepliesInv**: %ticket_replies%'
-      - '**ImportanceInv**: %ticket_importance%'
+      - '**Replies**: %ticket_replies%'
+      - '**Importance**: %ticket_importance%'
       - '**Category**: %ticket_category%'
       - '~~                                                              ~~'
   Claim:

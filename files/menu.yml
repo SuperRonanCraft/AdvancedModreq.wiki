@@ -23,6 +23,7 @@ List:
       - '&8Category&7: %ticket_category%'
       - '&8Time&7: %ticket_time%'
       - '&8ClaimedBy&7: &c%ticket_claimedby%'
+      - '&8Server&7: &a%ticket_server%'
       - ''
       - '&7Click to manage ticket!'
     Flagged:
@@ -36,6 +37,7 @@ List:
       - '&8Category&7: %ticket_category%'
       - '&8Time&7: %ticket_time%'
       - '&8ClaimedBy&7: &c%ticket_claimedby%'
+      - '&8Server&7: &a%ticket_server%'
       - ''
       - '&7Click to manage ticket!'
 Status:
@@ -51,6 +53,7 @@ Status:
     - '&8Category&7: %ticket_category%'
     - '&8Time&7: %ticket_time%'
     - '&8ClaimedBy&7: &c%ticket_claimedby%'
+    - '&8Server&7: &a%ticket_server%'
     - ''
     # Line contains a conditional placeholder which will only show up if ticket has a reply
     - '&7Left-Click to view replies!%ticket_status_reply_showline%'
@@ -72,6 +75,7 @@ Claimed:
     - '&8Category&7: %ticket_category%'
     - '&8Time&7: %ticket_time%'
     - '&8ClaimedBy&7: &c%ticket_claimedby%'
+    - '&8Server&7: &a%ticket_server%'
     - ''
     # Line contains a conditional placeholder which will only show up if ticket has a reply
     - '&7Left-Click to view replies!%ticket_status_reply_showline%'
@@ -109,6 +113,7 @@ Info:
     Name: '&b&lTeleport'
     Lore:
       - ''
+      - '&8Server&7: &a%ticket_server%'
       - '&8World&7: %ticket_world%'
       - '&8Coords&7: x:%ticket_x%, y:%ticket_y% z:%ticket_z%'
       - ''
@@ -335,3 +340,6 @@ Category:
           - ''
           - '&7Set ticket category to Other!'
         Slot: 5
+Template:
+  Title: '&lTickets | Create | Templates'
+  Size: 1
