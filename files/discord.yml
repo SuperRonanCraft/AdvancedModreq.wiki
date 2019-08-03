@@ -1,4 +1,3 @@
-##Enabled DiscordSRV
 Channels:
   Default: "123123123123" ##The id of the channel you wish to broadcast to
   Importance:
