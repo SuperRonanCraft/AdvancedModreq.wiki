@@ -25,14 +25,16 @@ Settings:
       Substitute: '***'
     # List off all blacklisted words
     Blacklist:
-    - 'dumb'
-    - 'stupid'
-    - 'crap'
+      - 'dumb'
+      - 'stupid'
+      - 'crap'
   Cooldown: # Amount of time between making new tickets
     Enabled: true
     Time: 5 # In minutes
+  Ticket:
+    Chat-Delay: 30 # Time is seconds to stop listening to ticket creating message
   Debug: false
-      
+
 Notifications:
   ## Notification when a ticket is closed and the player is online
   Closed:
@@ -53,7 +55,7 @@ Notifications:
     Enabled: true
     Sound: 'BLOCK_FIRE_EXTINGUISH'
   Join:
-    ## Notification if one of their tickets was replied, closed or resolved and if 
+    ## Notification if one of their tickets was replied, closed or resolved and if
     ## they have the permission "advancedmodreq.notifications.player"
     Player:
       Enabled: true
@@ -79,37 +81,63 @@ Economy:
 Alias:
   Enabled: false
   List:
-  - 'report'
+    - 'report'
 
 Category:
   Enabled: true
   Categories:
     ## Add your own custom Categories!
     - Griefing:
-      ## Description is the list that pops up when typing "/modreq categories" (Disabled if categories are disabled)
+        ## Description is the list that pops up when typing "/modreq categories" (Disabled if categories are disabled)
         Description:
-        - '&6&m------&r &6&lAdvancedModreq &8| &7Categories &6&m------'
-        - '&6Griefing &f- &7Make a report based off a grief you''ve witnessed'
+          - '&6Griefing &f- &7Make a report based off a grief you''ve witnessed'
         Importance: 5 ## Overrides importance, not allowing players to chose importance!
         Item: 'tnt'
+    - Cheating:
+        ## Description is the list that pops up when typing "/modreq categories" (Disabled if categories are disabled)
+        Description:
+          - '&6Griefing &f- &7Make a report based off a grief you''ve witnessed'
+        Importance: 5 ## Overrides importance, not allowing players to chose importance!
+        Item: 'iron_bars'
     - Other:
         Description:
-        - '&6Other &f- &7Make a report based off anything else'
+          - '&6Other &f- &7Make a report based off anything else'
         Importance: 0 ## Players can still chose an importance level!
         Item: 'anvil'
 
 Template:
   Enabled: true
   Templates:
-  ## Add your own custom Templates!
-  - Grief:
-      ## Auto populated fields
-      Message: 'I just witnessed a griefer, please come help! Using a template'
-      Importance: 0
-      Item: 'diamond_pickaxe'
-      Category: 'Griefing'
-  - Cheater:
-      Message: 'There is a cheater on the server! Using a template'
-      Importance: 5
-      Item: 'feather'
-      Category: 'Cheater'
+    ## Add your own custom Templates!
+    - Grief:
+        ## Auto populated fields
+        Message: 'I just witnessed a griefer, please come help! Using a template'
+        Importance: 0
+        Item: 'diamond_pickaxe'
+        Name: '&c&lGrief'
+        Lore:
+          - ''
+          - '&7Make a general ticket'
+          - '&7about a grief you'
+          - '&7have witnessed/found'
+        Category: 'Griefing'
+    - Cheater:
+        Message: 'There is a cheater on the server! Using a template'
+        Importance: 5
+        Item: 'feather'
+        Name: '&d&lCheating'
+        Lore:
+          - ''
+          - '&7Make a general ticket'
+          - '&7about a cheater you saw!'
+        Category: 'Cheater'
+    - Hacker:
+        Message: 'There is a hacker on the server! Using a template'
+        Importance: 4
+        Item: 'diamond'
+        Name: '&5&lHacker'
+        Lore:
+          - ''
+          - '&7Make a general ticket'
+          - '&7about a cheater you saw!'
+        Category: 'Cheater'

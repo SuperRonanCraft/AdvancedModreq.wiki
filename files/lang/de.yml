@@ -51,7 +51,10 @@ Messages:
     NoReplies: '%prefix%&cSorry, aber es scheint keine Antworten für das Ticket #%ticket_id% zu geben!'
     View: '%prefix%&7Antwort in Ticket #%ticket_id%, beantwortet von %ticket_replier%: &c%ticket_reply%'
   Notifications:
-    New: '%prefix%&7Ein neues Ticket mit der id #%ticket_id% und der wichtigkeit %ticket_importance%&7 wurde von %ticket_player% erstellt!'
+    Listening: '%prefix%&aLets give your ticket a message! &7Type your ticket message in your chat below...'
+    Create:
+      Normal: '%prefix%&7Ein neues Ticket mit der id #%ticket_id% wurde von %ticket_player% erstellt!'
+      Importance: '%prefix%&7Ein neues Ticket mit der id #%ticket_id% und der wichtigkeit %ticket_importance% wurde von %ticket_player% erstellt!'
     Reply: '%prefix%&e%ticket_replier% hat auf dein Ticket #%ticket_id% geantwortet'
     Opened: '%prefix%&eDein Ticket #%ticket_id% wurde für weitere Untersuchungen wieder geöffnet!'
     Closed:
@@ -97,6 +100,13 @@ Messages:
     Success: '%prefix%&7Ticket #%ticket_id% has a new importance level of %ticket_importance%&7!'
   Signs:
     Created: '%prefix%&7Command sign has been created! &7Command is... "&f/amr %command%&7"'
+  Cooldown:
+    Time: '%prefix%&cWhoops! &7Seems like you need to wait &e%h% hours, &e%m% minutes, %s% seconds &7to make a new ticket!'
+  Category:
+    Prefix:
+    - '&6&m------&r &6&lAdvancedModreq &8| &7Categories &6&m------'
+    Suffix:
+    - '&6&m------------'
 
 Placeholders:
   ## Für weitere Zeitformate, besuche: https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html
@@ -123,48 +133,58 @@ Placeholders:
     5: '&a✖✖✖✖✖'
 
 Help:
-  Use:
+  Prefix:
+  - ''
   - '&6&m------&r &6&lAdvancedModreq &8| &7Help &6&m------'
-  - '&6/%command% help &f- &7Zeigt die Hilfe-Seite'
-  Create:
-  - '&6/%command% create <message> &f- &7Erstellt ein Ticket'
-  Status:
-  - '&6/%command% status &f- &7Zeigt dein Ticket-StatusInv'
-  Replies:
-  - '&6/%command% replies <ticketID> &f- &7Zeigt alle Antworten eines Tickets'
   Categories:
   - '&6/%command% categories &f- &7Zeigt alle verfügbaren Kategorien'
-  List:
-  - '&6/%command% list [open/close] [chat] &f- &7Zeigt alle offenen/geschlossenen Tickets, optional im Chat &8Standart: open'
-  Open:
-  - '&6/%command% open <ticketID> &f- &7Öffnet ein geschlossenes Ticket'
+  Claim:
+  - '&6/%command% claim &f- &7Claim a ticket to service'
   Close:
   - '&6/%command% close <ticketID> [Nachricht] &f- &7Schliesst ein offenes Ticket mit einer optionalen Nachricht'
-  Teleport:
-  - '&6/%command% tp <ticketID> &f- &7Teleportiert zur originalen Position des Tickets'
-  View:
-  - '&6/%command% view <ticketID> &f- &7Zeigt ein Ticket direkt'
-  Rate:
-  - '&6/%command% rate <ticketID> <1-5> &f- &7Bewertet ein Ticket nach deiner Erfahrung, wenn es gelöst wurde'
-  Flag:
-  - '&6/%command% flag <ticketID> &f- &7(Un)Markiert ein Ticket, um Team-Mitgliedern mitzuteilen, wenn es geöffnet/geschlossen wird!'
-  Reply:
-  - '&6/%command% reply <ticketID> <Nachricht> &f- &7Antworte auf ein offenes Ticket'
+  Create:
+  - '&6/%command% create <message> &f- &7Erstellt ein Ticket'
   Delete:
   - '&6/%command% delete <ticketID> &f- &7Lösche ein Ticket'
-  Purge:
-  - '&6/%command% purge <open/closed/all> &f- &7Entfernt Tickets mit dem angegebenen StatusInv'
-  Reload:
-  - '&6/%command% reload &f- &7Lädt das Plugin neu'
-  Claim: 
-  - '&6/%command% claim &f- &7Claim a ticket to service'
-  Unclaim:
-  - '&6/%command% unclaim <ticketID> &f- &7Unclaim a ticket'
-  Language:
-  - '&6/%command% language <lang> &f- &7Change language and reload plugin'
+  Flag:
+  - '&6/%command% flag <ticketID> &f- &7(Un)Markiert ein Ticket, um Team-Mitgliedern mitzuteilen, wenn es geöffnet/geschlossen wird!'
+  Help:
+  - '&6/%command% help &f- &7Zeigt die Hilfe-Seite'
   Importance:
   - '&6/%command% importance <ticketID> <1-5> &f- &7Change a tickets importance level'
-
+  Language:
+  - '&6/%command% language <lang> &f- &7Change language and reload plugin'
+  List:
+  - '&6/%command% list [open/close] [chat] &f- &7Zeigt alle offenen/geschlossenen Tickets, optional im Chat &8Standart: open'
+  Manage:
+  - '&6/%command% manage &f- &7Mass manage tickets' #ENGLISH
+  Open:
+  - '&6/%command% open <ticketID> &f- &7Öffnet ein geschlossenes Ticket'
+  Purge:
+  - '&6/%command% purge <open/closed/all> &f- &7Entfernt Tickets mit dem angegebenen StatusInv'
+  Rate:
+  - '&6/%command% rate <ticketID> <1-5> &f- &7Bewertet ein Ticket nach deiner Erfahrung, wenn es gelöst wurde'
+  Reload:
+  - '&6/%command% reload &f- &7Lädt das Plugin neu'
+  Replies:
+  - '&6/%command% replies <ticketID> &f- &7Zeigt alle Antworten eines Tickets'
+  Reply:
+  - '&6/%command% reply <ticketID> <Nachricht> &f- &7Antworte auf ein offenes Ticket'
+  Settings:
+    - '&6/%command% settings &f- &7Edit plugin settings'
+  Status:
+  - '&6/%command% status &f- &7Zeigt dein Ticket-StatusInv'
+  Teleport:
+  - '&6/%command% tp <ticketID> &f- &7Teleportiert zur originalen Position des Tickets'
+  Unclaim:
+  - '&6/%command% unclaim <ticketID> &f- &7Unclaim a ticket'
+  View:
+  - '&6/%command% view <ticketID> &f- &7Zeigt ein Ticket direkt'
+  Version:
+  - '&6/%command% version &f &7View current plugin version' #ENGLISH
+  Suffix:
+  - '&6&m------&r &7Page &e%1 &8/&e %2 &6&m------' #ENGLISH
+  - ''
 Usage:
   Report: '%prefix%&7Verwendung: &6/%command% <Nachricht>'
   Create: '%prefix%&7Verwendung: &6/%command% create <Nachricht>'
