@@ -5,8 +5,8 @@
    * [MySQL](MySQL)
    * [Discord](Discord)
    * [Signs](Signs)
-   * [Menu](#Menu)
-   * [Ticket Placeholders](#Ticket-Placeholders)
+   * [Menu](Menu)
+   * [Ticket Placeholders](Ticket-Placeholders)
 ***
 ## Other Resources
    * [Permissions](Permissions)
