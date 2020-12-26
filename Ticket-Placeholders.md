@@ -4,9 +4,9 @@ All placeholders for tickets
 Disclaimer: Some messages do NOT support custom ticket placeholders!
 
 ---
-#Formatting: PLACEHOLDER_ID("suffix", <includes prefix?>)
+#Formatting: PLACEHOLDER_ID("suffix", \<includes prefix?\>)
 
-#Placeholder format: "ticket_<suffix>"
+#Placeholder format: "ticket_\<suffix\>"
 
     PLAYER("player"),
     ID("id"),
