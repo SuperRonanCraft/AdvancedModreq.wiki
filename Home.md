@@ -1,4 +1,4 @@
-Welcome to the Official wiki of **[AdvancedModreq](https://www.spigotmc.org/resources/advancedmodreq-player-ticket-management-gui-mysql-notifications.40528/)**!  
+Welcome to the Official wiki of **[AdvancedModreq](https://www.spigotmc.org/resources/advancedmodreq.40528/)**!  
 
 This wiki will help you on how to create a menu and adding stuff like items with different names, lores, enchantments, commands, ect.
 
