@@ -12,7 +12,7 @@ Need the default file? Get it [here](files/config.yml)
 
 ---
 ### Disable-Updater ###
-Disable the "update avaiable" if an update is available  
+Disable the "update available" join message if an update is available  
 
 ---
 ### Language-File ###
